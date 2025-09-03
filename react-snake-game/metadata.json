@@ -1,0 +1,5 @@
+
+{
+  "name": "React Snake Game",
+  "description": "A classic Snake game built with React, TypeScript, and Tailwind CSS. Control the snake to eat the food and grow as long as possible without hitting the walls or yourself."
+}
